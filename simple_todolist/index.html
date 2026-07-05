@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <title></title>
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class="overlay">
+            <div class="edit_box_wrapper">
+                <div class="edit_box">
+                    <button id="cancel_edit">X</button>
+                    <select name="tryb_edit" id="tryb_edit">
+                        <option value="none">wybierz kategorie</option>
+                        <option value="Praca">Praca</option>
+                        <option value="Szkoła">Szkoła</option>
+                        <option value="Inne">Inne</option>
+                    </select>
+
+                    <input type="text" id="input_task_edit">
+
+                    <button id="submit_edit">Edytuj</button>
+                </div>
+            </div>
+        </div>
+        
+        <div class="wrapper">
+            <div class="todo_list">
+                <h2>Lista</h2>
+
+                <select name="filter" id="filter">
+                    <option value="none">wybierz kategorie</option>
+                    <option value="Praca">Praca</option>
+                    <option value="Szkoła">Szkoła</option>
+                    <option value="Inne">Inne</option>
+                </select>
+
+                <input type="text" id="search">
+
+                <div id="task_list"></div>
+                <div id="tasks_sum"></div>
+            </div>
+
+            <div class="todo_list">
+                <h2>Dodaj zadanie</h2>
+                <div class="task_add_specs">
+                    <select name="tryb" id="tryb">
+                        <option value="none">wybierz kategorie</option>
+                        <option value="Praca">Praca</option>
+                        <option value="Szkoła">Szkoła</option>
+                        <option value="Inne">Inne</option>
+                    </select>
+
+                    <input type="text" id="input_task">
+                    <button id="add_task">Dodaj</button>
+                    <div id="error_msg"></div>
+                </div>
+            </div>
+        </div>
+
+        
+
+
+        <script src="script.js" async defer></script>
+    </body>
+</html>

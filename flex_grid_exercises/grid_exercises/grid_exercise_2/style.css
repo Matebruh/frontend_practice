@@ -1,0 +1,30 @@
+.grid-container {
+    display: grid;
+    grid-template-columns: 80vw 20vw;
+    grid-template-rows: 5vh 1fr 5vh;
+    grid-template-areas: 
+    "header header"
+    "main aside"
+    "footer footer";
+    height: 100vh;
+}
+
+header {
+    grid-area: header;
+    background-color: aqua;
+}
+
+main {
+    grid-area: main;
+    background-color: yellowgreen;
+}
+
+aside {
+    grid-area: aside;
+    background-color: brown;
+}
+
+footer {
+    grid-area: footer;
+    background-color: salmon;
+}

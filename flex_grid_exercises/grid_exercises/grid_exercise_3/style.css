@@ -1,0 +1,43 @@
+.grid-container {
+    display: grid;
+    grid-template-columns: 20vw 60vw 20vw;
+    grid-template-rows: 10vh 1fr 20vh 5vh;
+    grid-template-areas: 
+    "header header header"
+    "aside-left mid-sec aside-right"
+    "bot-sec bot-sec bot-sec"
+    "footer footer footer";
+    height: 100vh;
+}
+
+
+
+header {
+    grid-area: header;
+    background-color: aqua;
+}
+
+.aside-left {
+    grid-area: aside-left;
+    background-color: red;
+}
+
+.aside-right {
+    grid-area: aside-right;
+    background-color: greenyellow;
+}
+
+.mid-sec {
+    grid-area: mid-sec;
+    background-color: bisque;
+}
+
+.bot-sec {
+    grid-area: bot-sec;
+    background-color: blue;
+}
+
+footer {
+    grid-area: footer;
+    background-color: blueviolet;
+}

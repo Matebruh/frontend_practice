@@ -1,0 +1,35 @@
+.grid-container {
+    display: grid;
+    grid-template-columns: 20vw 60vw 20vw;
+    grid-template-rows: 10vh 1fr 20vh 5vh;
+    height: 100vh;
+}
+
+
+
+header {
+    background-color: aqua;
+    grid-column: 1 / span 3;
+}
+
+.aside-left {
+    background-color: red;
+}
+
+.mid-sec {
+    background-color: bisque;
+}
+
+.aside-right {
+    background-color: greenyellow;
+}
+
+.bot-sec {
+    background-color: blue;
+    grid-column: 1 / span 3;
+}
+
+footer {
+    background-color: blueviolet;
+    grid-column: 1 / span 3;
+}

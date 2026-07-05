@@ -1,0 +1,81 @@
+section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    border: black 2px solid;
+}
+
+.blok {
+    background-color: aqua;
+    height: 200px;
+    width: 200px;
+}
+
+.wraper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    border: red 2px solid;
+    width: 100vw;
+    height: 500px;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    margin: 20px;
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+}
+
+.lewastrona {
+    display: flex;
+    width: 50vw;
+    height: 200px;
+    background-color: aquamarine;
+}
+
+.prawastrona {
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    width: 50vw;
+    height: 200px;
+}
+
+.drugasekcja {
+    display: flex;
+    flex-direction: row;
+}
+
+.trzeciasekcja {
+    border: black 2px solid;
+    height: 200px;
+    width: 200px;
+    margin-left: 50px;
+    padding-left: 20px;
+}
+
+.scroll {
+    position: absolute;
+    right: 5%;
+    bottom: 5%;
+}
+
+.czwsek {
+    position: relative;
+    border: black 2px solid;
+    height: 200px;
+    width: 100vw;
+}
+
+.scroll2 {
+    position: absolute;
+    left: 5%;
+    top: 5%;
+}

@@ -1,0 +1,96 @@
+.section-grid {
+    display: grid;
+    grid-template-columns: auto auto auto;
+    justify-content: center;
+    gap: 40px;
+}
+
+/*grid-template-columns - number of columns and their width*/
+
+.wraper {
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr; /*flexible fraction*/
+    gap: 10px;
+    width: 30vw;
+    height: 30vh;
+    background-color: burlywood;
+}
+
+.blok {
+    background-color: aquamarine;
+}
+
+.wraper2 {
+    display: grid;
+    grid-template-columns: 25% 50% 25%;
+    gap: 10px;
+    width: 30vw;
+    height: 30vh;
+    background-color: #c98a38;
+}
+
+.blok2 {
+    background-color: #7ffff9;
+}
+
+/*grid-template-rows - number of rows and their height*/
+
+.wraper3 {
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    grid-template-rows: 100px auto 100px;
+    gap: 10px;
+    width: 30vw;
+    height: 30vh;
+    background-color: #ffa735;
+}
+
+.blok3 {
+    background-color: #08e7c9;
+}
+
+/*
+justify-content:
+space-evenly - equal space between elements
+space-around - little space to left and right for first, mid elements get equal more space
+space-between - no space for first and last, most space for mid elements
+center - grid elems go to center
+start,end
+
+align-content:
+same as j-c but instead of from left to right, it goes from top to bottom
+
+there is also this place-content: start center; - which syntax is place-content: align-content justify-content
+*/
+
+.wraper4 {
+    display: grid;
+    grid-template-columns: 70px 70px 70px;
+    justify-content: space-evenly;
+    gap: 10px;
+    width: 30vw;
+    height: 30vh;
+    background-color: #9c820c;
+}
+
+.blok4 {
+    background-color: #00268d;
+    color: white;
+}
+
+.wraper5 {
+    display: grid;
+    grid-template-columns: 70px 70px 70px;
+
+    gap: 10px;
+    width: 30vw;
+    height: 30vh;
+    background-color: #9c820c;
+}
+
+.blok5 {
+    background-color: #00268d;
+    color: white;
+}
+
+
